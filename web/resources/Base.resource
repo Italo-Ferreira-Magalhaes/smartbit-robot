@@ -1,6 +1,8 @@
 *** Settings ***
 Documentation    Arquivo principal do projeto Robot
 
+Variables    Env.py
+
 Library     JSONLibrary
 Library     Browser
 Library     ../../libs/Account.py
@@ -24,8 +26,8 @@ ${ADMIN_PASSWORD}    pwd123
 *** Keywords ***
 
 Start session
-    New Browser     browser=chromium    headless=False
-    New Page        http://localhost:3000
+    New Browser     browser=${BROWSER}    headless=${HEADLESS}
+    New Page        ${BASE_URL}
 
 # Helpers
 Get Json fixture

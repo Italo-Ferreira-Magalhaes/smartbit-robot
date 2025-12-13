@@ -1,13 +1,14 @@
 *** Settings ***
 Documentation    Ações e Elementos da Login Page
 
+Variables    ../Env.py
 
 Library    Browser
 
 *** Keywords ***
 Go to login page
 
-    Go To    url=http://localhost:3000/login
+    Go To    url=${BASE_URL}/login
 
 
 Submit login form
