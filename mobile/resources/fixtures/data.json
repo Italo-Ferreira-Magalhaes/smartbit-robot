@@ -1,0 +1,47 @@
+{
+    "login":{
+        "account":{
+            "name": "Ronnie James Dio",
+            "email": "ronnie.james.dio@teste.com.br",
+            "cpf": "85542619096"
+        },
+
+        "plan": {
+            "name": "Plano Black",
+            "id": 2,
+            "price": 79.99
+        },
+
+        "credit_card":{
+            "number": "4242424242424242",
+            "holder": "Ronnie James Dio",
+            "month": "01",
+            "year": "2030",
+            "cvv": "123"
+        }
+    },
+
+    "update":{
+        "account":{
+            "name": "James Hetfield",
+            "email": "james.hetfield@teste.com.br",
+            "cpf": "17655626006",
+            "weight": 85,
+            "height": 175
+        },
+
+        "plan": {
+            "name": "Plano Black",
+            "id": 2,
+            "price": 79.99
+        },
+
+        "credit_card":{
+            "number": "4242424242424242",
+            "holder": "James Hetfield",
+            "month": "01",
+            "year": "2030",
+            "cvv": "123"
+        }
+    }
+}

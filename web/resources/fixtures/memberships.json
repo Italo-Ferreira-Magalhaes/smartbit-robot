@@ -1,0 +1,89 @@
+{
+    "create":{
+        "account":{
+            "name": "Paulo Cintura",
+            "email": "paulo.cintura@teste.com.br",
+            "cpf": "34532249066"
+        },
+
+        "plan": {
+            "name": "Plano Black",
+            "id": 2,
+            "price": 79.99
+        },
+
+        "credit_card":{
+            "number": "4242424242424242",
+            "holder": "Paulo Cintura",
+            "month": "01",
+            "year": "2030",
+            "cvv": "123"
+        }
+    },
+
+    "duplicate":{
+        "account":{
+            "name": "Bruce Dickinson",
+            "email": "bruce.dickinson@teste.com.br",
+            "cpf": "21450036066"
+        },
+
+        "plan": {
+            "name": "Plano Smart",
+            "id": 1,
+            "price": 99.99
+        },
+        
+        "credit_card":{
+            "number": "4242424242424242",
+            "holder": "Bruce Dickinson",
+            "month": "02",
+            "year": "2032",
+            "cvv": "123"
+        }
+    },
+
+    "search":{
+        "account":{
+            "name": "Ozzy Osbourne",
+            "email": "ozzy.osbourne@teste.com.br",
+            "cpf": "20813660025"
+        },
+
+        "plan": {
+            "name": "Plano Smart",
+            "id": 1,
+            "price": 99.99
+        },
+        
+        "credit_card":{
+            "number": "4242424242424242",
+            "holder": "Ozzy Osbourne",
+            "month": "02",
+            "year": "2032",
+            "cvv": "123"
+        }
+    },
+
+    "remove":{
+        "account":{
+            "name": "Lemmy Killmister",
+            "email": "lemmy.killmister@teste.com.br",
+            "cpf": "20813660025"
+        },
+
+        "plan": {
+            "name": "Plano Smart",
+            "id": 1,
+            "price": 99.99
+        },
+        
+        "credit_card":{
+            "number": "4242424242424242",
+            "holder": "Lemmy Killmister",
+            "month": "02",
+            "year": "2032",
+            "cvv": "123"
+        }
+    }
+}
